@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nihaj Gallery | Photography</title>
+
+    <meta name="description" content="Explore a beautiful collection of nature, city and wildlife photography.">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#" class="logo">NIHAJ<span>.</span></a>
+
+            <a href="#gallery" class="nav-link">Explore Gallery ↗</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="subtitle">VISUAL STORIES · PHOTOGRAPHY</p>
+
+            <h1>Every picture<br>tells a <span>story.</span></h1>
+
+            <p class="hero-description">
+                Explore beautiful moments captured through the lens.
+                A collection of nature, cities and wildlife.
+            </p>
+
+            <a href="#gallery" class="explore-btn">
+                Explore Collection ↓
+            </a>
+        </div>
+
+        <div class="hero-decoration">01 — 18</div>
+    </section>
+
+    <!-- Gallery Section -->
+    <main id="gallery" class="gallery-section">
+
+        <div class="section-heading">
+            <div>
+                <p class="subtitle">DISCOVER THE WORLD</p>
+                <h2>My Collection<span>.</span></h2>
+            </div>
+
+            <p class="photo-count" id="photoCount">
+                6 PHOTOGRAPHS
+            </p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="nature">
+                Nature
+            </button>
+
+            <button class="filter-btn" data-filter="city">
+                City
+            </button>
+
+            <button class="filter-btn" data-filter="wildlife">
+                Wildlife
+            </button>
+        </div>
+
+        <!-- Images will be added using JavaScript -->
+        <div class="gallery-grid" id="galleryGrid"></div>
+
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+
+        <button class="close-btn" id="closeBtn"
+                aria-label="Close image viewer">
+            &times;
+        </button>
+
+        <button class="lightbox-nav prev-btn" id="prevBtn"
+                aria-label="Previous image">
+            &#10094;
+        </button>
+
+        <div class="lightbox-content">
+            <img id="lightboxImage" src="" alt="Selected photograph">
+
+            <div class="lightbox-info">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxCategory"></p>
+            </div>
+        </div>
+
+        <button class="lightbox-nav next-btn" id="nextBtn"
+                aria-label="Next image">
+            &#10095;
+        </button>
+
+        <p class="lightbox-counter" id="lightboxCounter"></p>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <a href="#" class="logo">NIHAJ<span>.</span></a>
+
+        <p>Capturing moments. Creating memories.</p>
+
+        <p class="copyright">
+            © 2026 Nihaj Gallery. All rights reserved.
+        </p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    
+
+</body>
+</html>
